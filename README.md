@@ -1,3 +1,6 @@
+> **项目已迁移至 [PS1 两作简体中文汉化合集](https://github.com/XEMPZ/PS1-Satomi-AncientRoman-zh-CN)。**
+> 最新统一发布包：[合集 Releases](https://github.com/XEMPZ/PS1-Satomi-AncientRoman-zh-CN/releases/tag/r10-v13-experimental-mitnc)。本仓库仅保留原有版本与历史资料。
+
 # 远古浪漫：黑暗之力 — 简体中文实验版 v13
 PS1 日版双盘（SLPS-011.08/第二盘）。爱好者实验补丁，未完整通关。请从自己持有的原盘应用补丁；本项目不提供游戏镜像、BIOS、原始音视频或资源包。
 **v06 的旧记忆卡存档不兼容 v10/v13；建议新游戏。** 两盘必须使用同一版本，不要混用不同版本即时存档。原始片头及对白字体仍有已知限制。
